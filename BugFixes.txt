@@ -1,0 +1,4 @@
+14-Nov-2011	FDOMcorr_template1_3.m delete attaching wavelengths to QS data (template 1_2 line 63)
+14-Nov-2011	FDOMcorr_template1_3.m clarify that you need to choose a Raman integration range
+14-Nov-2011	MatchSamples.m - Allow duplicates in the filelist1
+12-Dec-2011	ReadInEEMs.m - Fixed some problems with Ex and Em headers for Varian files
